@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+    --font-comic:"Comic Neue", cursive;
+    
+}
